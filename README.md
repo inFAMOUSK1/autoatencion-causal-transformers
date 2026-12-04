@@ -4,7 +4,7 @@ Demostración didáctica de una cabeza de autoatención causal usando solo
 operaciones matriciales con NumPy. Proyecto de investigación de
 Álgebra Matricial.
 
-Autor: Carlos Antonio Batista Rodriguez 
+Autor: Carlos Antonio Batista Rodriguez (inFAMOUSK1)
 
 ## Qué hace
 
